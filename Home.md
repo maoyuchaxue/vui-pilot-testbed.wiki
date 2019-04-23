@@ -1,5 +1,7 @@
 本项目是一个用于VUI Wizard-of-Oz相关实验的实验平台。主要可以进行的实验流程包括对话流程和唤醒实验两个部分，见以下说明。
 
+要使用平台，请见![环境搭建](https://github.com/maoyuchaxue/vui-pilot-testbed/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)一节
+
 ## 对话流程
 
 ![对话方式图](https://github.com/maoyuchaxue/vui-pilot-testbed/blob/master/wiki/user-graph.png)
